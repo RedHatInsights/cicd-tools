@@ -5,7 +5,7 @@ install_location="${1:-/tools/bin}"
 
 install_mc_tools() {
 
-    local url="https://dl.min.io/client/mc/release/linux-amd64/mc"
+    local url="https://github.com/minio/mc/releases/download/RELEASE.2025-08-13T08-35-41Z/mc.linux-amd64.RELEASE.2025-08-13T08-35-41Z"
     __install_tool 'mc' "$url" 'false' 'mc'
 }
 
