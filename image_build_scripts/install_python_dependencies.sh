@@ -3,7 +3,7 @@ set -e
 
 dependencies=(
     "awscli==1.29.28"
-    "crc-bonfire>=6.18.1"
+    "crc-bonfire>=6.8.0"
     "pydantic"
 )
 
